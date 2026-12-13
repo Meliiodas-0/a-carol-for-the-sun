@@ -28,6 +28,6 @@ The nineteen runtime models and the source for the lighthouse masonry were gener
 
 The material tiles in `surfaces/` are cropped and made repeatable from Meshy exports. The exterior mesh is fitted around authored interior architecture, stairs, floors, and collision. Glass, terrain, utility hardware, puzzle glyphs, lighting and particle effects, and synthesized audio are authored in the game. Reference images and previous artwork are absent from the production bundle.
 
-The `*-distance.glb` meshes reuse the original Meshy textures. The software renderer swaps to these lighter meshes for distant scenery and draws the detailed originals up close.
+The `*-distance.glb` derivatives reuse the original Meshy textures. The software renderer uses these lighter meshes for common scenery, repeated fixtures, and the glove.
 
 The source generations are private. The contest draft links the public playable build, with selected Meshy models attached for review. [Someone’s Santa event](https://www.meshy.ai/events/someones-santa)
