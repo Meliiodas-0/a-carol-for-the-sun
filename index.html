@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111927">
+  <meta name="description" content="Climb a frozen lighthouse and play a carol to bring back Christmas morning.">
+  <title>A Carol for the Sun</title>
+  <script type="module" crossorigin src="./assets/index-BVChYAK6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-5ieId9vl.css">
+</head>
+<body>
+<main id="game" data-mode="loading">
+  <div id="world" role="region" aria-label="Game view"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <p id="loading" role="status">Loading the harbor…</p>
+  <section id="title" aria-labelledby="game-title" hidden>
+    <h1 id="game-title">A Carol<br>for the Sun</h1>
+    <p>Christmas morning. The harbor is still dark.</p>
+    <div class="start-actions"><button class="primary" id="begin">Begin</button><button class="link" id="title-help">Controls</button></div>
+  </section>
+  <header id="hud" hidden><p id="objective" aria-live="polite"></p></header>
+  <nav class="tools" aria-label="Game options" hidden>
+    <button class="link" id="sound" aria-pressed="false">Sound on</button>
+    <button class="link" id="pause" aria-label="Pause and controls" hidden>Pause</button>
+  </nav>
+  <div id="reticle" aria-hidden="true" hidden></div>
+  <div id="movement-hint" hidden><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk <span><kbd>Shift</kbd> Move faster</span> <span>Mouse or drag to look</span></div>
+  <div id="fairy-speech" role="status" hidden>The sun forgot to rise! Follow us to the lighthouse. Your carol can wake it.</div>
+  <button id="mouse-return" class="world-control" hidden>Resume mouse look</button>
+  <div id="dawn-vignette" aria-hidden="true"></div>
+  <div id="hotspots" hidden><button class="world-control" id="interact"><span>Ring the bell</span> <kbd>E</kbd></button></div>
+  <div id="touch-actions" hidden><div id="stick" aria-label="Move"><span id="thumb"></span></div><button class="primary" id="touch-interact" hidden>Ring bell</button></div>
+  <section id="music" aria-label="Play the chimes" hidden>
+    <div id="phrase" aria-label="Notes to play"></div>
+    <div class="notes"><button data-note="1" aria-label="Play triangle"><span>△</span><kbd>1</kbd></button><button data-note="2" aria-label="Play circle"><span>○</span><kbd>2</kbd></button><button data-note="3" aria-label="Play square"><span>□</span><kbd>3</kbd></button></div>
+    <div class="music-foot"><p id="feedback" role="status"></p><button class="link" id="replay">Replay phrase <kbd>R</kbd></button></div>
+  </section>
+  <section id="ending" hidden>
+    <h2>Good morning.</h2><p>From the village, a carol answers yours.</p>
+    <button class="link" id="restart">Play again</button>
+  </section>
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">Controls</h2>
+    <dl>
+      <div><dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Walk in any direction. Use the thumbstick on touch screens.</dd></div>
+      <div><dt><kbd>Shift</kbd></dt><dd>Hold while walking to move faster.</dd></div>
+      <div><dt>Mouse or drag</dt><dd>Look around. Arrow keys can also turn the camera.</dd></div>
+      <div><dt><kbd>E</kbd></dt><dd>Ring the doorbell, or click it in the scene.</dd></div>
+      <div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Play △, ○ and □. The chimes are clickable.</dd></div>
+      <div><dt><kbd>R</kbd></dt><dd>Replay the current phrase.</dd></div>
+    </dl>
+    <p id="render-info" hidden>This window is using software graphics. The game has reduced its rendering detail.</p>
+    <button class="primary" id="resume">Close</button>
+    <p id="music-credit">“Silent Night” by Kevin MacLeod, <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100075" target="_blank" rel="noopener noreferrer">Incompetech</a>. <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a>. Edited for the game.</p>
+  </dialog>
+  <audio id="soundtrack" loop preload="none" hidden></audio>
+  <p id="graphics-error" role="alert" hidden>The scene couldn’t load. Refresh, or try a browser with WebGL enabled.</p>
+</main>
+</body>
+</html>
